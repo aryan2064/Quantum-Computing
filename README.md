@@ -21,14 +21,14 @@ This project documents my coursework and practice with quantum circuit design, i
 - Quantum tunneling visualizations and animations
 
 ## Project Files
-- `Quantum_Half_Adder.ipynb`
-- `Quantum_Half_Subtractor.ipynb`
-- `Quantum_Adder_and_Subtractor.ipynb`
-- `Equivalent_Circuit.ipynb`
-- `qbit_Visualization.ipynb`
-- `tunneling_graph.ipynb`
-- `tunneling_visualization.ipynb`
-- `tunneling_animation.ipynb`
+- [`Quantum_Half_Adder.ipynb`](./Quantum_Half_Adder.ipynb)
+- [`Quantum_Half_Subtractor.ipynb`](./Quantum_Half_Subtractor.ipynb)
+- [`Quantum_Adder_and_Subtractor.ipynb`](./Quantum_Adder_and_Subtractor.ipynb)
+- [`Equivalent_Circuit.ipynb`](./Equivalent_Circuit.ipynb)
+- [`qbit_Visualization.ipynb`](./qbit_Visualization.ipynb)
+- [`tunneling_graph.ipynb`](./tunneling_graph.ipynb)
+- [`tunneling_visualization.ipynb`](./tunneling_visualization.ipynb)
+- [`tunneling_animation.ipynb`](./tunneling_animation.ipynb)
 
 ## How to Run
 1. Install Python 3.9+.
